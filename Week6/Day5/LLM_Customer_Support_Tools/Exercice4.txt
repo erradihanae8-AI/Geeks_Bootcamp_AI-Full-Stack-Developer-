@@ -1,0 +1,23 @@
+Exercise 4 – Test Independent Calls
+
+Input:
+
+`Compare the statuses of orders A104 and A205.`
+
+**Observed behavior:**
+
+The agent successfully retrieves the status of both orders and compares their results.
+
+Execution metrics:
+- Model Calls: 3
+- Tool Calls: 2
+- Tool used: `get_order_status` (called twice)
+- Execution strategy: Separate iterations
+
+Results:
+- A104: Shipped
+- A205: Processing
+
+Conclusion:
+
+The agent successfully handles multiple independent tool requests. According to the execution trace, it requested each order lookup in a separate model iteration rather than requesting both tools in the same iteration. It then combined the results into a final comparison.

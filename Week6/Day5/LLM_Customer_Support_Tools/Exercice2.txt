@@ -1,0 +1,19 @@
+Exercise 2 – Compare Agent Execution
+
+Test A: Where is order A104?
+
+- Model Calls: 2
+- Tool Calls: 1
+- Tool used: `get_order_status`
+- Result: The order is shipped and expected to arrive on December 5, 2026.
+
+Test B: Check order A104 and explain the relevant delivery-delay guidance.
+
+- Model Calls: 3
+- Tool Calls: 2
+- Tools used: `get_order_status`, `search_policy`
+- Result: The agent retrieves the order status, searches for the corresponding policy, and generates a final response.
+
+Conclusion:
+
+Test B requires more model and tool calls because the agent must perform two tool operations instead of one. This demonstrates how an agent can dynamically select and execute multiple tools depending on the complexity of the user's request.

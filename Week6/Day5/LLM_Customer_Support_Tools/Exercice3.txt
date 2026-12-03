@@ -1,0 +1,18 @@
+Exercise 3 – Test Missing Information
+
+Input:
+
+`Check my order and explain what I should do next.`
+
+Observed behavior:
+
+The chatbot asks the customer to provide an order ID before checking the order status.
+
+Metrics:
+- Model Calls: 1
+- Tool Calls: 0
+- Status: PASS
+
+Conclusion:
+
+The agent correctly detects missing information and requests the required order reference. It does not invent an order ID or execute unnecessary tools. This demonstrates proper input validation and reliable agent behavior.

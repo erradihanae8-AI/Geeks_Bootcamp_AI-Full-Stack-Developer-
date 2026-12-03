@@ -1,0 +1,20 @@
+Exercise 6 – Inspect a Nonexistent Order
+
+Input:
+
+`Check order A999 and explain its delivery status.`
+
+Observed behavior:
+
+The agent attempts to retrieve order A999, but the backend returns an HTTP 404 response because the order does not exist.
+
+Execution metrics:
+- Model Calls: 2
+- Tool Calls: 1
+- Tool used: `get_order_status`
+- Tool result: `{"found": false, "error": "Order not found"}`
+- Status: PASS
+
+Conclusion:
+
+The agent correctly handles nonexistent orders by informing the customer that no matching order was found. It does not incorrectly interpret a missing order as delivered or canceled. This demonstrates proper error handling and prevents misleading responses.

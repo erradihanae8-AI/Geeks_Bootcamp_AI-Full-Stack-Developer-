@@ -1,0 +1,20 @@
+Exercise 5 – Verify a Model-Call Limit Without a Live Model
+
+Test objective:
+
+Verify that the agent respects its maximum model-call limit without depending on a live LLM.
+
+Test configuration:
+- A mocked Groq client was created using `unittest.mock`.
+- The fake model always requests the `get_order_status` tool.
+- Maximum model calls: 1.
+
+Observed results:
+- Status: `stopped`
+- Stop reason: `model_call_limit`
+- Tool calls: `0`
+- Assertions: All passed.
+
+Conclusion:
+
+The test successfully verifies the agent's model-call limit. When the maximum number of model calls is reached, the agent stops before executing the requested tool. This confirms that the application's control flow works correctly and can be tested independently of live model behavior.

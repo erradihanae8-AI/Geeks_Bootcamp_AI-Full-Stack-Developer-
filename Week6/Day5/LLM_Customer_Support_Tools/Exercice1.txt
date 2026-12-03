@@ -1,0 +1,14 @@
+Exercise 1 – Follow a Dependent Sequence
+
+Test input:
+`Check order A205, then find the policy relevant to its current status.`
+
+Observations:
+- The `get_order_status` tool executed successfully.
+- Order A205 returned the status `processing`.
+- The `search_policy` tool used `processing` as its input.
+- The final response correctly combined the order information and the relevant processing policy.
+
+Conclusion: PASS
+
+The AI agent successfully performed a dependent sequence of tool calls. The second tool used information returned by the first tool to provide an accurate final answer.
