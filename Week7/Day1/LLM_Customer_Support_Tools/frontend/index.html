@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="chat-container">
+        <header>
+            <h1>Customer Support Chatbot</h1>
+            <p>Persistent Conversation Memory</p>
+        </header>
+
+        <div class="conversation-info">
+            <strong>Conversation ID:</strong>
+            <span id="conversationId">Loading...</span>
+        </div>
+
+        <main id="chatMessages">
+            <p class="loading">Loading conversation...</p>
+        </main>
+
+        <form id="messageForm">
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type your message..."
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="sendButton">Send</button>
+        </form>
+
+        <p id="statusMessage"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
