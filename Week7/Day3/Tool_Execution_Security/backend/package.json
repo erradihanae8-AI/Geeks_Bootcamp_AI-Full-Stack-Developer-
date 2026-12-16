@@ -1,0 +1,11 @@
+
+{
+  "name": "tool-execution-security-backend",
+  "version": "1.0.0",
+  "description": "Order API for tool execution security exercises",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
